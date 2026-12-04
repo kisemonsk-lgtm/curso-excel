@@ -1,0 +1,11 @@
+﻿Código;Descrição;Categoria;Unidade;Mínimo;Saldo;Preço unitário;Fornecedor
+P-01;Parafuso M8;Fixação;un;200;180;0,35;FixaBem
+P-02;Porca M8;Fixação;un;300;640;0,12;FixaBem
+E-01;Luva de raspa;EPI;par;30;75;12,5;Alfa EPI
+E-02;Óculos de proteção;EPI;un;15;22;8,4;Alfa EPI
+E-03;Protetor auricular;EPI;par;50;41;1,9;Beta Segurança
+A-01;Disco de corte;Abrasivo;un;25;14;6,9;CorteSul
+A-02;Lixa 120;Abrasivo;fl;100;230;1,2;CorteSul
+L-01;Graxa 1 kg;Lubrificante;pote;10;9;28;LubriMax
+L-02;Óleo desengripante;Lubrificante;un;12;30;14,75;LubriMax
+EL-01;Fita isolante;Elétrica;rolo;20;48;4,3;EletroPonto

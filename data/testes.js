@@ -1,0 +1,40 @@
+// Testes de nível. Em cada questão: p = pergunta, o = opções (a PRIMEIRA é a correta), c = comentário.
+// A ordem das opções é embaralhada na tela.
+export default {
+  1: [
+    { p: 'Qual é o endereço da célula na coluna C, linha 5?', o: ['C5', '5C', 'C:5', 'L5C3'], c: 'Primeiro a letra da coluna, depois o número da linha.' },
+    { p: 'Como começa toda fórmula?', o: ['Com o sinal =', 'Com o sinal #', 'Com aspas', 'Com o nome da planilha'], c: 'Sem o = o Excel entende como texto.' },
+    { p: 'Entradas em B2 e saídas em C2. Qual fórmula dá o saldo?', o: ['=B2-C2', '=C2-B2', '=SOMA(B2;C2)', 'B2-C2'], c: 'Saldo é entrada menos saída.' },
+    { p: 'Qual fórmula soma as saídas de C2 até C50?', o: ['=SOMA(C2:C50)', '=SOMA(C2;C50)', '=C2:C50', '=SOMAR(C2-C50)'], c: ':" significa "até"; ";" somaria só as duas células.' },
+    { p: 'MÉDIA de um intervalo com 10, 20, uma célula vazia e 30 é:', o: ['20', '15', '60', '30'], c: 'A vazia não conta: 60 ÷ 3.' },
+    { p: 'Para achar a menor cotação use:', o: ['MÍNIMO', 'MÁXIMO', 'CONT.NÚM', 'MÉDIA'], c: 'MÍNIMO devolve o menor número.' },
+    { p: 'CONT.NÚM sobre os valores 5, "pendente", 8 e vazio retorna:', o: ['2', '3', '4', '13'], c: 'Só conta números.' },
+    { p: 'O que acontece ao formatar 14 como Moeda?', o: ['Muda a aparência, o valor continua 14', 'O valor vira texto', 'O valor é multiplicado por 100', 'A célula deixa de somar'], c: 'Formatação não altera o valor.' },
+    { p: 'Para repetir o cabeçalho em todas as páginas impressas:', o: ['Imprimir Títulos', 'Congelar Painéis', 'Mesclar e Centralizar', 'Classificar'], c: 'Congelar Painéis vale só para a tela.' },
+    { p: 'Qual atalho edita a célula ativa?', o: ['F2', 'F4', 'Ctrl + P', 'Esc'], c: 'F2 entra em modo de edição.' },
+  ],
+  2: [
+    { p: 'Ao copiar =B2*$F$1 uma linha para baixo, obtém-se:', o: ['=B3*$F$1', '=B3*$F$2', '=B2*$F$1', '=C2*$F$1'], c: 'A parte com $ não muda.' },
+    { p: 'Saldo em D2, mínimo em E2. Qual fórmula avisa a reposição?', o: ['=SE(D2<E2;"REPOR";"OK")', '=SE(D2>E2;"REPOR";"OK")', '=SE(D2<E2;REPOR;OK)', '=SE("REPOR";D2<E2)'], c: 'Textos entre aspas.' },
+    { p: 'E(VERDADEIRO; FALSO) resulta em:', o: ['FALSO', 'VERDADEIRO', '#VALOR!', '0,5'], c: 'E exige todas verdadeiras.' },
+    { p: 'Somar quantidades (D) apenas das linhas "Saída" (B):', o: ['=SOMASE(B:B;"Saída";D:D)', '=SOMASE(D:D;"Saída";B:B)', '=CONT.SE(B:B;"Saída")', '=SOMA(B:B="Saída")'], c: 'Critério, depois a soma.' },
+    { p: 'O quarto argumento FALSO no PROCV significa:', o: ['Busca exata', 'Busca aproximada', 'Ocultar erros', 'Procurar de baixo para cima'], c: 'Sem ele o resultado pode estar errado.' },
+    { p: 'Alternativa ao PROCX em versões antigas:', o: ['ÍNDICE + CORRESP', 'SOMA + SE', 'ÚNICO', 'FILTRO'], c: 'FILTRO e ÚNICO também são novas.' },
+    { p: 'PROCV mostrou #N/D. O mais provável é:', o: ['O valor não foi encontrado', 'Divisão por zero', 'Nome de função errado', 'Coluna estreita'], c: '#N/D = não disponível.' },
+    { p: 'Pedido em 01/03 e entrega em 08/03. =entrega-pedido retorna:', o: ['7', '8', '07/03', '#VALOR!'], c: 'Datas são números.' },
+    { p: 'Para permitir só "Entrada" ou "Saída" numa célula:', o: ['Validação de Dados', 'Formatação Condicional', 'Filtro', 'Congelar Painéis'], c: 'Validação restringe o que é digitado.' },
+    { p: 'Melhor gráfico para comparar o saldo de vários itens:', o: ['Barras ou colunas', 'Pizza com 40 fatias', 'Dispersão', 'Radar'], c: 'Barras facilitam a comparação.' },
+  ],
+  3: [
+    { p: 'CORRESP devolve:', o: ['A posição do valor', 'O próprio valor', 'A soma', 'O endereço em texto'], c: 'A ÍNDICE usa essa posição.' },
+    { p: 'Na SOMASES, o primeiro argumento é:', o: ['O intervalo da soma', 'O primeiro critério', 'O intervalo do critério', 'O número da coluna'], c: 'Ao contrário da SOMASE.' },
+    { p: 'CONT.SES com dois critérios conta linhas que atendem:', o: ['Aos dois ao mesmo tempo', 'A pelo menos um', 'Só ao primeiro', 'A nenhum'], c: 'Critérios cumulativos.' },
+    { p: '#DESPEJAR! numa FILTRO indica:', o: ['Não há espaço livre para o resultado', 'Lista vazia', 'Função inexistente', 'Divisão por zero'], c: 'Limpe as células vizinhas.' },
+    { p: 'Para listar fornecedores sem repetição:', o: ['ÚNICO', 'SOMASE', 'PROCV', 'ARRUMAR'], c: 'Em versões antigas, Remover Duplicadas.' },
+    { p: 'Lançou dados novos e a tabela dinâmica não mudou. Falta:', o: ['Atualizar', 'Salvar', 'Imprimir', 'Mesclar'], c: 'Dinâmicas não atualizam sozinhas.' },
+    { p: 'Segmentação de dados serve para:', o: ['Filtrar relatórios por botões', 'Dividir o texto em colunas', 'Proteger a planilha', 'Gravar macros'], c: 'É um filtro visual.' },
+    { p: 'Ferramenta para importar e limpar CSV de forma repetível:', o: ['Power Query', 'Pincel de Formatação', 'Validação', 'Congelar Painéis'], c: 'As etapas ficam gravadas.' },
+    { p: 'Formato necessário para salvar macros:', o: ['.xlsm', '.xlsx', '.csv', '.pdf'], c: '.xlsx descarta o código.' },
+    { p: 'Recebeu um arquivo com macros de origem desconhecida:', o: ['Não habilitar e avisar a TI', 'Habilitar para ver o que faz', 'Renomear e habilitar', 'Encaminhar a colegas'], c: 'Macros podem ser maliciosas.' },
+  ],
+};

@@ -1,0 +1,61 @@
+﻿Data;Tipo;Código;Descrição;Quantidade;Setor;Documento
+05/01/2026;Entrada;P-01;Parafuso M8;50;Almoxarifado;NF-1000
+06/01/2026;Saída;L-01;Graxa 1 kg;5;Manutenção;REQ-001
+07/01/2026;Saída;E-03;Protetor auricular;8;Expedição;REQ-002
+09/01/2026;Saída;P-02;Porca M8;11;Elétrica;REQ-003
+10/01/2026;Entrada;L-02;Óleo desengripante;90;Almoxarifado;NF-1004
+12/01/2026;Saída;A-01;Disco de corte;17;Manutenção;REQ-004
+13/01/2026;Saída;E-01;Luva de raspa;3;Expedição;REQ-005
+15/01/2026;Saída;EL-01;Fita isolante;6;Elétrica;REQ-006
+16/01/2026;Entrada;A-02;Lixa 120;80;Almoxarifado;NF-1008
+18/01/2026;Saída;E-02;Óculos de proteção;12;Manutenção;REQ-007
+19/01/2026;Saída;P-01;Parafuso M8;15;Expedição;REQ-008
+20/01/2026;Saída;L-01;Graxa 1 kg;18;Elétrica;REQ-009
+22/01/2026;Entrada;E-03;Protetor auricular;70;Almoxarifado;NF-1012
+23/01/2026;Saída;P-02;Porca M8;7;Manutenção;REQ-010
+25/01/2026;Saída;L-02;Óleo desengripante;10;Expedição;REQ-011
+26/01/2026;Saída;A-01;Disco de corte;13;Elétrica;REQ-012
+28/01/2026;Entrada;E-01;Luva de raspa;60;Almoxarifado;NF-1016
+29/01/2026;Saída;EL-01;Fita isolante;2;Manutenção;REQ-013
+31/01/2026;Saída;A-02;Lixa 120;5;Expedição;REQ-014
+01/02/2026;Saída;E-02;Óculos de proteção;8;Elétrica;REQ-015
+03/02/2026;Entrada;P-01;Parafuso M8;50;Almoxarifado;NF-1020
+04/02/2026;Saída;L-01;Graxa 1 kg;14;Manutenção;REQ-016
+05/02/2026;Saída;E-03;Protetor auricular;17;Expedição;REQ-017
+07/02/2026;Saída;P-02;Porca M8;3;Elétrica;REQ-018
+08/02/2026;Entrada;L-02;Óleo desengripante;90;Almoxarifado;NF-1024
+10/02/2026;Saída;A-01;Disco de corte;9;Manutenção;REQ-019
+11/02/2026;Saída;E-01;Luva de raspa;12;Expedição;REQ-020
+13/02/2026;Saída;EL-01;Fita isolante;15;Elétrica;REQ-021
+14/02/2026;Entrada;A-02;Lixa 120;80;Almoxarifado;NF-1028
+16/02/2026;Saída;E-02;Óculos de proteção;4;Manutenção;REQ-022
+17/02/2026;Saída;P-01;Parafuso M8;7;Expedição;REQ-023
+18/02/2026;Saída;L-01;Graxa 1 kg;10;Elétrica;REQ-024
+20/02/2026;Entrada;E-03;Protetor auricular;70;Almoxarifado;NF-1032
+21/02/2026;Saída;P-02;Porca M8;16;Manutenção;REQ-025
+23/02/2026;Saída;L-02;Óleo desengripante;2;Expedição;REQ-026
+24/02/2026;Saída;A-01;Disco de corte;5;Elétrica;REQ-027
+26/02/2026;Entrada;E-01;Luva de raspa;60;Almoxarifado;NF-1036
+27/02/2026;Saída;EL-01;Fita isolante;11;Manutenção;REQ-028
+01/03/2026;Saída;A-02;Lixa 120;14;Expedição;REQ-029
+02/03/2026;Saída;E-02;Óculos de proteção;17;Elétrica;REQ-030
+04/03/2026;Entrada;P-01;Parafuso M8;50;Almoxarifado;NF-1040
+05/03/2026;Saída;L-01;Graxa 1 kg;6;Manutenção;REQ-031
+06/03/2026;Saída;E-03;Protetor auricular;9;Expedição;REQ-032
+08/03/2026;Saída;P-02;Porca M8;12;Elétrica;REQ-033
+09/03/2026;Entrada;L-02;Óleo desengripante;90;Almoxarifado;NF-1044
+11/03/2026;Saída;A-01;Disco de corte;18;Manutenção;REQ-034
+12/03/2026;Saída;E-01;Luva de raspa;4;Expedição;REQ-035
+14/03/2026;Saída;EL-01;Fita isolante;7;Elétrica;REQ-036
+15/03/2026;Entrada;A-02;Lixa 120;80;Almoxarifado;NF-1048
+17/03/2026;Saída;E-02;Óculos de proteção;13;Manutenção;REQ-037
+18/03/2026;Saída;P-01;Parafuso M8;16;Expedição;REQ-038
+19/03/2026;Saída;L-01;Graxa 1 kg;2;Elétrica;REQ-039
+21/03/2026;Entrada;E-03;Protetor auricular;70;Almoxarifado;NF-1052
+22/03/2026;Saída;P-02;Porca M8;8;Manutenção;REQ-040
+24/03/2026;Saída;L-02;Óleo desengripante;11;Expedição;REQ-041
+25/03/2026;Saída;A-01;Disco de corte;14;Elétrica;REQ-042
+27/03/2026;Entrada;E-01;Luva de raspa;60;Almoxarifado;NF-1056
+28/03/2026;Saída;EL-01;Fita isolante;3;Manutenção;REQ-043
+30/03/2026;Saída;A-02;Lixa 120;6;Expedição;REQ-044
+31/03/2026;Saída;E-02;Óculos de proteção;9;Elétrica;REQ-045
